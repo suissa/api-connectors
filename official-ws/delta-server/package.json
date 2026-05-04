@@ -16,7 +16,7 @@
   "dependencies": {
     "bitmex-realtime-api": "^0.4.3",
     "debug": "^4.1.1",
-    "ejs": "^2.7.2",
+    "ejs": "^3.1.10",
     "express": "^4.17.1",
     "lodash": "^4.17.15"
   },
